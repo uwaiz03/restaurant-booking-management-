@@ -47,7 +47,7 @@ The cashier has limited but essential access:
 
 | Feature | Preview |
 |---------|---------|
-| 🧑‍💼 **Manager Dashboard** | ![Manager Dashboard](screenshots/manager-dashboard.png) |
+| 🧑‍💼 **Manager Dashboard** |[Manager Dashboard](screenshots/manager-dashboard.png) |
 | 👥 **Membership** | ![Membership](screenshots/member.png) |
 | 🪑 **Table Booking** | ![Table Booking](screenshots/table-booking.png) |
 | 💰 **Revenue Report** | ![Revenue Report](screenshots/revenue-report.png) |
@@ -57,4 +57,4 @@ The cashier has limited but essential access:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Sri2704/Restaurant_Booking_Management.git
+   git clone https://github.com/uwaiz03/Restaurant_Booking_Management.git
