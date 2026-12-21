@@ -45,13 +45,12 @@ The cashier has limited but essential access:
 
 ## 📸 Screenshots
 
-| Feature                | Preview                         |
-|------------------------|----------------------------------|
+| Feature | Preview |
+|---------|---------|
 | 🧑‍💼 **Manager Dashboard** | ![Manager Dashboard](screenshots/manager-dashboard.png) |
-| 🧑‍💼 **Membership** | ![Manager Dashboard](screenshots/member.png) |
-| 🪑 **Table Booking**     | ![Table Booking](screenshots/table-booking.png) |
-| 💰 **Revenue Report**   | ![Revenue Report](screenshots/revenue-report.png) |
-
+| 👥 **Membership** | ![Membership](screenshots/member.png) |
+| 🪑 **Table Booking** | ![Table Booking](screenshots/table-booking.png) |
+| 💰 **Revenue Report** | ![Revenue Report](screenshots/revenue-report.png) |
 ---
 
 ## 🚀 Getting Started
