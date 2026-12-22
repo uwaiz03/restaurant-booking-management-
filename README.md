@@ -47,10 +47,10 @@ The cashier has limited but essential access:
 
 | Feature                | Preview                         |
 |------------------------|----------------------------------|
-| 🧑‍💼 **Manager Dashboard** | ![Manager Dashboard](screenshots/manager-dashboard.png) |
-| 🧑‍💼 **Membership** | ![Manager Dashboard](screenshots/member.png) |
-| 🪑 **Table Booking**     | ![Table Booking](screenshots/table-booking.png) |
-| 💰 **Revenue Report**   | ![Revenue Report](screenshots/revenue-report.png) |
+| 🧑‍💼 **Manager Dashboard** | ![Manager Dashboard](/manager-dashboard.png) |
+| 🧑‍💼 **Membership** | ![Manager Dashboard](/member.png) |
+| 🪑 **Table Booking**     | ![Table Booking](/table-booking.png) |
+| 💰 **Revenue Report**   | ![Revenue Report](/revenue-report.png) |
 
 ---
 
